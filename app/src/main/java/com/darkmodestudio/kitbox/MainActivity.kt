@@ -41,6 +41,7 @@ import kotlinx.coroutines.launch
 class MainActivity : ComponentActivity() {
     private var incomingUrisState = mutableStateOf<List<Uri>>(emptyList())
 
+    @OptIn(ExperimentalMaterial3Api::class)
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         extractIncomingUris(intent)
@@ -121,7 +122,6 @@ class MainActivity : ComponentActivity() {
         extractIncomingUris(intent)
     }
 
-    @OptIn(ExperimentalMaterial3Api::class)
     private fun extractIncomingUris(intent: Intent?) {
         if (intent == null) return
         val uris = when (intent.action) {
