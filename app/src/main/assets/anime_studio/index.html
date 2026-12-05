@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>KitBox Anime Studio</title>
+  <link rel="stylesheet" href="studio.css" />
+</head>
+<body>
+  <div class="studio-wrap">
+    <div class="mode-bar">
+      <button class="tab-btn active" data-mode="text">Kinetic Text</button>
+      <button class="tab-btn" data-mode="svg">SVG Draw</button>
+      <button class="tab-btn" data-mode="chart">CSV Chart</button>
+    </div>
+    <div class="stage-card">
+      <div id="stage"></div>
+    </div>
+    <div class="controls" id="controls-text">
+      <input id="text-input" type="text" value="KITBOX STUDIO" placeholder="Enter text..." />
+      <div class="preset-row">
+        <button class="preset-btn" onclick="playTextPreset('stagger')">Stagger Pop</button>
+        <button class="preset-btn" onclick="playTextPreset('wave')">Wave</button>
+        <button class="preset-btn" onclick="playTextPreset('slide')">Slide Up</button>
+      </div>
+    </div>
+    <div class="controls hidden" id="controls-svg">
+      <div class="preset-row">
+        <button class="preset-btn" onclick="playSvgDraw('orbit')">Orbit Path</button>
+        <button class="preset-btn" onclick="playSvgDraw('wave')">Wave Curve</button>
+        <button class="preset-btn" onclick="playSvgDraw('hex')">Hexagon</button>
+      </div>
+    </div>
+    <div class="controls hidden" id="controls-chart">
+      <textarea id="csv-input" rows="3">Mon,42
+Tue,68
+Wed,54
+Thu,91
+Fri,76</textarea>
+      <div class="preset-row">
+        <button class="preset-btn" onclick="renderCsvChart()">Animate Chart</button>
+      </div>
+    </div>
+    <div class="action-row">
+      <button class="primary-btn" onclick="replayActive()">Replay</button>
+      <button class="secondary-btn" onclick="exportStagePng()">Export PNG</button>
+    </div>
+  </div>
+  <script src="anime.min.js"></script>
+  <script src="studio.js"></script>
+</body>
+</html>
