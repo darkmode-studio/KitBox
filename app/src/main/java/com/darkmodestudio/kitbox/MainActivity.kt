@@ -45,4 +45,148 @@ import com.darkmodestudio.kitbox.ui.tools.UtilitiesScreen
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
-    private var incomingUrisState = mutableStateOf<List<Ur¤øø¡•µÁÑå1¥ÍÐ ¤¤((€€€=ÁÑ%¸¡áÁ•É¥µ•¹Ñ…±5…Ñ•É¥…°ÍÁ¤èé±…ÍÌ¤(€€€½Ù•ÉÉ¥‘”™Õ¸½¹É•…Ñ”¡Í…Ù•‘%¹ÍÑ…¹•MÑ…Ñ”è	Õ¹‘±”ü¤ì(€€€€€€€ÍÕÁ•È¹½¹É•…Ñ”¡Í…Ù•‘%¹ÍÑ…¹•MÑ…Ñ”¤(€€€€€€€•áÑÉ…Ñ%¹½µ¥¹UÉ¥Ì¡¥¹Ñ•¹Ð¤((€€€€€€€Í•Ñ½¹Ñ•¹Ðì(€€€€€€€€€€€-¥Ñ	½áQ¡•µ”ì(€€€€€€€€€€€€€€€Ù…°¹…Ù½¹ÑÉ½±±•È€ôÉ•µ•µ‰•É9…Ù½¹ÑÉ½±±•È ¤(€€€€€€€€€€€€€€€Ù…°Í¹…­‰…É!½ÍÑMÑ…Ñ”€ôÉ•µ•µ‰•ÈìM¹…­‰…É!½ÍÑMÑ…Ñ” ¤ô(€€€€€€€€€€€€€€€Ù…°Í½Á”€ôÉ•µ•µ‰•É½É½ÕÑ¥¹•M½Á” ¤(€€€€€€€€€€€€€€€Ù…°ÕÉÉ•¹Ñ	…­MÑ…¬‰ä¹…Ù½¹ÑÉ½±±•È¹ÕÉÉ•¹Ñ	…­MÑ…­¹ÑÉåÍMÑ…Ñ” ¤(€€€€€€€€€€€€€€€Ù…°ÕÉÉ•¹ÑI½ÕÑ”€ôÕÉÉ•¹Ñ	…­MÑ…¬ü¹‘•ÍÑ¥¹…Ñ¥½¸ü¹É½ÕÑ”€üè€‰¡½µ”ˆ((€€€€€€€€€€€€€€€Ù…ÈÍ•±•Ñ•‘UÉ¥Ì‰äÉ•µ•µ‰•Èì¥¹½µ¥¹UÉ¥ÍMÑ…Ñ”ô(€€€€€€€€€€€€€€€Ù…ÈÉ½ÕÑ•‘¥±”‰äÉ•µ•µ‰•È¡Í•±•Ñ•‘UÉ¥Ì¤ì(€€€€€€€€€€€€€€€€€€€µÕÑ…‰±•MÑ…Ñ•=˜ñI½ÕÑ•‘¥±”üø (€€€€€€€€€€€€€€€€€€€€€€€Í•±•Ñ•‘UÉ¥Ì¹™¥ÉÍÑ=É9Õ±° ¤ü¹±•Ðì¥±•I½ÕÑ•È¹¥¹ÍÁ•Ð¡Ñ¡¥Í5…¥¹Ñ¥Ù¥Ñä°¥Ð¤ô(€€€€€€€€€€€€€€€€€€€€¤(€€€€€€€€€€€€€€€ô((€€€€€€€€€€€€€€€Ù…°Í•ÑÑ¥¹ÍMÑ½É”€ôÉ•µ•µ‰•Èì¥M•ÑÑ¥¹ÍMÑ½É”¡Ñ¡¥Í5…¥¹Ñ¥Ù¥Ñä¤ô(€€€€€€€€€€€€€€€Ù…È…¥½¹™¥œ‰äÉ•µ•µ‰•ÈìµÕÑ…‰±•MÑ…Ñ•=˜¡Í•ÑÑ¥¹ÍMÑ½É”¹±½… ¤¤ô(€€€€€€€€€€€€€€€Ù…ÈÍ¡½Ý¥M•ÑÑ¥¹Ì‰äÉ•µ•µ‰•ÈìµÕÑ…‰±•MÑ…Ñ•=˜¡™…±Í”¤ô(€€€€€€€€€€€€€€€Ù…È¥Í¥IÕ¹¹¥¹œ‰äÉ•µ•µ‰•ÈìµÕÑ…‰±•MÑ…Ñ•=˜¡™…±Í”¤ô(€€€€€€€€€€€€€€€Ù…°ÕÉ¥MÑ½É”€ôÉ•µ•µ‰•ÈìUÉ¥M•ÍÍ¥½¹MÑ½É”¡Ñ¡¥Í5…¥¹Ñ¥Ù¥Ñä¤ô((€€€€€€€€€€€€€€€Ù…°Í¡½Ý5•ÍÍ…”è€¡MÑÉ¥¹œ¤€´øU¹¥Ð€ôìµÍœ€´ø(€€€€€€€€€€€€€€€€€€€Í½Á”¹±…Õ¹ ìÍ¹…­‰…É!½ÍÑMÑ…Ñ”¹Í¡½ÝM¹…­‰…È¡µÍœ¤ô(€€€€€€€€€€€€€€€ô((€€€€€€€€€€€€€€€M…™™½± (€€€€€€€€€€€€€€€€€€€Í¹…­‰…É!½ÍÐ€ôìM¹…­‰…É!½ÍÐ¡Í¹…­‰…É!½ÍÑMÑ…Ñ”¤ô°(€€€€€€€€€€€€€€€€€€€Ñ½Á	…È€ôì(€€€€€€€€€€€€€€€€€€€€€€€¥˜€¡ÕÉÉ•¹ÑI½ÕÑ”€„ô€‰¡½µ”ˆ¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€Q½ÁÁÁ	…È (€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Ñ¥Ñ±”€ôìQ•áÐ ‰-¥Ñ	½àˆ¤ô°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¹…Ù¥…Ñ¥½¹%½¸€ôì(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€%½¹	ÕÑÑ½¸¡½¹±¥¬€ôì¹…Ù½¹ÑÉ½±±•È¹Á½Á	…­MÑ…¬ ¤ô¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€%½¸¡%½¹Ì¹ÕÑ½5¥ÉÉ½É•¹I½Õ¹‘•¹ÉÉ½Ý	…¬°½¹Ñ•¹Ñ•ÍÉ¥ÁÑ¥½¸€ô€‰	…¬ˆ¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¤(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€ô°(€€€€€€€€€€€€€€€€€€€‰½ÑÑ½µ	…È€ôì(€€€€€€€€€€€€€€€€€€€€€€€¥AÉ½µÁÑ	…È (€€€€€€€€€€€€€€€€€€€€€€€€€€€ÍÑ…•‘½Õ¹Ð€ôÍ•±•Ñ•‘UÉ¥Ì¹Í¥é”°(€€€€€€€€€€€€€€€€€€€€€€€€€€€¥ÍIÕ¹¹¥¹œ€ô¥Í¥IÕ¹¹¥¹œ°(€€€€€€€€€€€€€€€€€€€€€€€€€€€½¹=Á•¹M•ÑÑ¥¹Ì€ôìÍ¡½Ý¥M•ÑÑ¥¹Ì€ôÑÉÕ”ô°(€€€€€€€€€€€€€€€€€€€€€€€€€€€½¹IÕ¹AÉ½µÁÐ€ôìÁÉ½µÁÐ€´ø(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¥˜€¡…¥½¹™¥œ¹…Á¥-•ä¹¥Í	±…¹¬ ¤¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Í¡½Ý¥M•ÑÑ¥¹Ì€ôÑÉÕ”(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Í¡½Ý5•ÍÍ…” ‰‘…¸A$­•ä¥¸$¹¥¹”Í•ÑÑ¥¹Ì™¥ÉÍÐ¸ˆ¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€É•ÑÕÉ¹¥AÉ½µÁÑ	…È(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Í½Á”¹±…Õ¹ ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¥Í¥IÕ¹¹¥¹œ€ôÑÉÕ”(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Ù…°É½ÕÑ•È€ô¥½µµ…¹‘I½ÕÑ•È (€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€½¹Ñ•áÐ€ôÑ¡¥Í5…¥¹Ñ¥Ù¥Ñä°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€±¥•¹Ð€ô=Á•¹¥½µÁ…Ñ±¥•¹Ð¡…¥½¹™¥œ¤°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ÕÉ¥MÑ½É”€ôÕÉ¥MÑ½É”(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€É½ÕÑ•È¹•á•ÕÑ”¡ÁÉ½µÁÐ°Í•±•Ñ•‘UÉ¥Ì¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¹½¹MÕ•ÍÌìÍ¡½Ý5•ÍÍ…”¡¥Ð¹ÍÕµµ…Éä¤ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¹½¹…¥±ÕÉ”ìÍ¡½Ý5•ÍÍ…” ‰$ÉÉ½Èè€‘í¥Ð¹µ•ÍÍ…•ôˆ¤ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€¥Í¥IÕ¹¹¥¹œ€ô™…±Í”(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€€¤(€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€¤ì¥¹¹•ÉA…‘‘¥¹œ€´ø(€€€€€€€€€€€€€€€€€€€9…Ù!½ÍÐ (€€€€€€€€€€€€€€€€€€€€€€€¹…Ù½¹ÑÉ½±±•È€ô¹…Ù½¹ÑÉ½±±•È°(€€€€€€€€€€€€€€€€€€€€€€€ÍÑ…ÉÑ•ÍÑ¥¹…Ñ¥½¸€ô€‰¡½µ”ˆ°(€€€€€€€€€€€€€€€€€€€€€€€µ½‘¥™¥•È€ô5½‘¥™¥•È¹Á…‘‘¥¹œ¡¥¹¹•ÉA…‘‘¥¹œ¤(€€€€€€€€€€€€€€€€€€€€¤ì(€€€€€€€€€€€€€€€€€€€€€€€½µÁ½Í…‰±” ‰¡½µ”ˆ¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€!½µ•MÉ••¸ (€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€É½ÕÑ•‘¥±”€ôÉ½ÕÑ•‘¥±”°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€½¹A¥­¥±•Ì€ôìÕÉ¥Ì€´øÍ•±•Ñ•‘UÉ¥Ì€ôÕÉ¥Ìô°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€½¹±•…ÉI½ÕÑ•‘¥±”€ôì(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€Í•±•Ñ•‘UÉ¥Ì€ô•µÁÑå1¥ÍÐ ¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€É½ÕÑ•‘¥±”€ô¹Õ±°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€ô°(€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€€½¹=Á•¹I½ÕÑ”€ôìÉ½ÕÑ”€´ø¹…Ù½¹ÑÉ½±±•È¹¹…Ù¥…Ñ”¡É½ÕÑ”¤ô(€€€€€€€€€€€€€€€€€€€€€€€€€€€€¤(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€½µÁ½Í…‰±” ‰Á‘˜ˆ¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€A‘™Q½½±ÍMÉ••¸¡Í¡…É•‘UÉ¥Ì€ôÍ•±•Ñ•‘UÉ¥Ì°½¹M¡½Ý5•ÍÍ…”€ôÍ¡½Ý5•ÍÍ…”¤(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€½µÁ½Í…‰±” ‰¥µ…”ˆ¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€%µ…•Q½½±ÍMÉ••¸¡Í¡…É•‘UÉ¥Ì€ôÍ•±•Ñ•‘UÉ¥Ì°½¹M¡½Ý5•ÍÍ…”€ôÍ¡½Ý5•ÍÍ…”¤(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€½µÁ½Í…‰±” ‰‘…Ñ…}‘•Øˆ¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€…Ñ…•ÙQ½½±ÍMÉ••¸ ¤(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€½µÁ½Í…‰±” ‰ÕÑ¥±¥Ñ¥•Ìˆ¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€UÑ¥±¥Ñ¥•ÍMÉ••¸¡½¹M¡½Ý5•ÍÍ…”€ôÍ¡½Ý5•ÍÍ…”¤(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€€€€½µÁ½Í…‰±” ‰…¹¥µ•}ÍÑÕ‘¥¼ˆ¤ì(€€€€€€€€€€€€€€€€€€€€€€€€€€€¹¥µ•MÑÕ‘¥½MÉ••¸¡½¹M¡½Ý5•ÍÍ…”€ôÍ¡½Ý5•ÍÍ…”¤(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€ô((€€€€€€€€€€€€€€€¥˜€¡Í¡½Ý¥M•ÑÑ¥¹Ì¤ì(€€€€€€€€€€€€€€€€€€€¥M•ÑÑ¥¹Í¥…±½œ (€€€€€€€€€€€€€€€€€€€€€€€ÕÉÉ•¹Ð€ô…¥½¹™¥œ°(€€€€€€€€€€€€€€€€€€€€€€€½¹¥Íµ¥ÍÌ€ôìÍ¡½Ý¥M•ÑÑ¥¹Ì€ô™…±Í”ô°(€€€€€€€€€€€€€€€€€€€€€€€½¹M…Ù”€ôì(€€€€€€€€€€€€€€€€€€€€€€€€€€€…¥½¹™¥œ€ô¥Ð(€€€€€€€€€€€€€€€€€€€€€€€€€€€Í•ÑÑ¥¹ÍMÑ½É”¹Í…Ù”¡¥Ð¤(€€€€€€€€€€€€€€€€€€€€€€€€€€€Í¡½Ý¥M•ÑÑ¥¹Ì€ô™…±Í”(€€€€€€€€€€€€€€€€€€€€€€€ô(€€€€€€€€€€€€€€€€€€€€¤(€€€€€€€€€€€€€€€ô(€€€€€€€€€€€ô(€€€€€€€ô(€€€ô((€€€½Ù•ÉÉ¥‘”™Õ¸½¹9•Ý%¹Ñ•¹Ð¡¥¹Ñ•¹Ðè%¹Ñ•¹Ð¤ì(€€€€€€€ÍÕÁ•È¹½¹9•Ý%¹Ñ•¹Ð¡¥¹Ñ•¹Ð¤(€€€€€€€•áÑÉ…Ñ%¹½µ¥¹UÉ¥Ì¡¥¹Ñ•¹Ð¤(€€€ô((€€€ÁÉ¥Ù…Ñ”™Õ¸•áÑÉ…Ñ%¹½µ¥¹UÉ¥Ì¡¥¹Ñ•¹Ðè%¹Ñ•¹Ðü¤ì(€€€€€€€¥˜€¡¥¹Ñ•¹Ð€ôô¹Õ±°¤É•ÑÕÉ¸(€€€€€€€Ù…°ÕÉ¥Ì€ôÝ¡•¸€¡¥¹Ñ•¹Ð¹…Ñ¥½¸¤ì(€€€€€€€€€€€%¹Ñ•¹Ð¹Q%=9}M9€´ø±¥ÍÑ=™9½Ñ9Õ±° (€€€€€€€€€€€€€€€%¹Ñ•¹Ñ½µÁ…Ð¹•ÑA…É•±…‰±•áÑÉ„¡¥¹Ñ•¹Ð°%¹Ñ•¹Ð¹aQI}MQI4°UÉ¤èé±…ÍÌ¹©…Ù„¤(€€€€€€€€€€€€¤(€€€€€€€€€€€%¹Ñ•¹Ð¹Q%=9}M9}5U1Q%A1€´ø%¹Ñ•¹Ñ½µÁ…Ð¹•ÑA…É•±…‰±•ÉÉ…å1¥ÍÑáÑÉ„ (€€€€€€€€€€€€€€€¥¹Ñ•¹Ð°(€€€€€€€€€€€€€€€%¹Ñ•¹Ð¹aQI}MQI4°(€€€€€€€€€€€€€€€UÉ¤èé±…ÍÌ¹©…Ù„(€€€€€€€€€€€€¤¹½ÉµÁÑä ¤(€€€€€€€€€€€•±Í”€´ø•µÁÑå1¥ÍÐ ¤(€€€€€€€ô(€€€€€€€¥˜€¡ÕÉ¥Ì¹¥Í9½ÑµÁÑä ¤¤ì(€€€€€€€€€€€¥¹½µ¥¹UÉ¥ÍMÑ…Ñ”¹Ù…±Õ”€ôÕÉ¥Ì(€€€€€€€ô(€€€ô)ô(
+    private var incomingUrisState = mutableStateOf<List<Uri>>(emptyList())
+
+    @OptIn(ExperimentalMaterial3Api::class)
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        extractIncomingUris(intent)
+
+        setContent {
+            KitBoxTheme {
+                val navController = rememberNavController()
+                val snackbarHostState = remember { SnackbarHostState() }
+                val scope = rememberCoroutineScope()
+                val currentBackStack by navController.currentBackStackEntryAsState()
+                val currentRoute = currentBackStack?.destination?.route ?: "home"
+
+                var selectedUris by remember { incomingUrisState }
+                var routedFile by remember(selectedUris) {
+                    mutableStateOf<RoutedFile?>(
+                        selectedUris.firstOrNull()?.let { FileRouter.inspect(this@MainActivity, it) }
+                    )
+                }
+
+                val settingsStore = remember { AiSettingsStore(this@MainActivity) }
+                var aiConfig by remember { mutableStateOf(settingsStore.load()) }
+                var showAiSettings by remember { mutableStateOf(false) }
+                var isAiRunning by remember { mutableStateOf(false) }
+                val uriStore = remember { UriSessionStore(this@MainActivity) }
+
+                val showMessage: (String) -> Unit = { msg ->
+                    scope.launch { snackbarHostState.showSnackbar(msg) }
+                }
+
+                Scaffold(
+                    snackbarHost = { SnackbarHost(snackbarHostState) },
+                    topBar = {
+                        if (currentRoute != "home") {
+                            TopAppBar(
+                                title = { Text("KitBox") },
+                                navigationIcon = {
+                                    IconButton(onClick = { navController.popBackStack() }) {
+                                        Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Back")
+                                    }
+                                }
+                            )
+                        }
+                    },
+                    bottomBar = {
+                        AiPromptBar(
+                            stagedCount = selectedUris.size,
+                            isRunning = isAiRunning,
+                            onOpenSettings = { showAiSettings = true },
+                            onRunPrompt = { prompt ->
+                                if (aiConfig.apiKey.isBlank()) {
+                                    showAiSettings = true
+                                    showMessage("Add an API key in AI Engine settings first.")
+                                    return@AiPromptBar
+                                }
+                                scope.launch {
+                                    isAiRunning = true
+                                    val router = AiCommandRouter(
+                                        context = this@MainActivity,
+                                        client = OpenAiCompatClient(aiConfig),
+                                        uriStore = uriStore
+                                    )
+                                    router.execute(prompt, selectedUris)
+                                        .onSuccess { showMessage(it.summary) }
+                                        .onFailure { showMessage("AI Error: ${it.message}") }
+                                    isAiRunning = false
+                                }
+                            }
+                        )
+                    }
+                ) { innerPadding ->
+                    NavHost(
+                        navController = navController,
+                        startDestination = "home",
+                        modifier = Modifier.padding(innerPadding)
+                    ) {
+                        composable("home") {
+                            HomeScreen(
+                                routedFile = routedFile,
+                                onPickFiles = { uris -> selectedUris = uris },
+                                onClearRoutedFile = {
+                                    selectedUris = emptyList()
+                                    routedFile = null
+                                },
+                                onOpenRoute = { route -> navController.navigate(route) }
+                            )
+                        }
+                        composable("pdf") {
+                            PdfToolsScreen(sharedUris = selectedUris, onShowMessage = showMessage)
+                        }
+                        composable("image") {
+                            ImageToolsScreen(sharedUris = selectedUris, onShowMessage = showMessage)
+                        }
+                        composable("data_dev") {
+                            DataDevToolsScreen()
+                        }
+                        composable("utilities") {
+                            UtilitiesScreen(onShowMessage = showMessage)
+                        }
+                        composable("anime_studio") {
+                            AnimeStudioScreen(onShowMessage = showMessage)
+                        }
+                    }
+                }
+
+                if (showAiSettings) {
+                    AiSettingsDialog(
+                        current = aiConfig,
+                        onDismiss = { showAiSettings = false },
+                        onSave = {
+                            aiConfig = it
+                            settingsStore.save(it)
+                            showAiSettings = false
+                        }
+                    )
+                }
+            }
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        extractIncomingUris(intent)
+    }
+
+    private fun extractIncomingUris(intent: Intent?) {
+        if (intent == null) return
+        val uris = when (intent.action) {
+            Intent.ACTION_SEND -> listOfNotNull(
+                IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java)
+            )
+            Intent.ACTION_SEND_MULTIPLE -> IntentCompat.getParcelableArrayListExtra(
+                intent,
+                Intent.EXTRA_STREAM,
+                Uri::class.java
+            ).orEmpty()
+            else -> emptyList()
+        }
+        if (uris.isNotEmpty()) {
+            incomingUrisState.value = uris
+        }
+    }
+}
