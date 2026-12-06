@@ -22,8 +22,8 @@ function playTextPreset(preset) {
   const stage = document.getElementById('stage');
   const txt = document.getElementById('text-input').value || 'KITBOX';
   const chars = [...txt].map(c => `<span class="kinetic-char">${c === ' ' ? '&nbsp;' : c}</span>`).join('');
-  stage.innerHTML = `<div class="kinetic-word">${chars}</div>`;
-  if (!hasAnime()) return;
+  stage.innerHTML = `<dv class="kinetic-word">${chars}</div>`;
+   if (!hasAnime()) return;
   if (preset === 'stagger') {
     anime({
       targets: '.kinetic-char',
@@ -36,7 +36,7 @@ function playTextPreset(preset) {
     });
   } else if (preset === 'wave') {
     anime({
-      targets: '.kinetic-char',
+  4  targets: '.kinetic-char',
       translateY: [-14, 14],
       direction: 'alternate',
       loop: true,
@@ -67,7 +67,7 @@ function playSvgDraw(shape) {
   stage.innerHTML = `<svg id="draw-svg" width="210" height="150" viewBox="0 0 210 150" fill="none" stroke="#73a2fa" stroke-width="4" stroke-linecap="round">${paths[shape] || paths.orbit}</svg>`;
   if (!hasAnime()) return;
   anime({
-    targets: '#draw-svg path, #draw-svg circle, #draw-svg ellipse, #draw-svg polygon',
+  4 targets: '#draw-svg path, #draw-svg circle, #draw-svg ellipse, #draw-svg polygon',
     strokeDashoffset: [anime.setDashoffset, 0],
     easing: 'easeInOutSine',
     duration: 1400,
@@ -139,3 +139,61 @@ function exportStagePng() {
 }
 
 playTextPreset('stagger');
+
+window.KitBoxStudio = {
+  runFromAi(rawArgs) {
+    const cfg = typeof rawArgs === 'string' ? JSON.parse(rawArgs) : (rawArgs || {});
+    const mode = cfg.mode || 'kinetic_text';
+    const accent = cfg.accent_hex || '#73A2FA';
+    const duration = Number(cfg.duration_ms) || 1400;
+
+    const selectTab = (tabMode) => {
+      const btn = document.querySelector(`.tab-btn[data-mode="${tabMode}"]`);
+      if (btn) btn.click();
+    };
+
+    if (mode === 'kinetic_text') {
+      const input = document.getElementById('text-input');
+      if (input && cfg.payload) input.value = String(cfg.payload);
+      selectTab('text');
+      const word = document.querySelector('#stage .kinetic-word');
+      if (word) word.style.color = accent;
+    } else if (mode === 'svg_draw') {
+      selectTab('svg');
+      const payload = String(cfg.payload || 'orbit').trim();
+      if (payload === 'orbit' || payload === 'wave' || payload === 'hex') {
+        playSvgDraw(payload);
+      } else {
+        const stage = document.getElementById('stage');
+        const inner = payload.startsWith('<') ? payload : `<path d="${payload}" />`;
+        stage.innerHTML = `<svg id="draw-svg" width="210" height="150" viewBox="0 0 210 150" fill="none" stroke="${accent}" stroke-width="4" stroke-linecap="round">${inner}</svg>`;
+        if (hasAnime()) {
+          anime({
+            targets: '#draw-svg path, #draw-svg circle, #draw-svg ellipse, #draw-svg polygon',
+            strokeDashoffset: [anime.setDashoffset, 0],
+            easing: 'easeInOutSine',
+            duration,
+            delay: anime.stagger(180)
+          });
+        }
+      }
+    } else if (mode === 'csv_chart') {
+      let csvText = String(cfg.payload || '').trim();
+      if (csvText.startsWith('[')) {
+        try {
+          const arr = JSON.parse(csvText);
+          if (Array.isArray(arr) && arr.length > 0) {
+            const keys = Object.keys(arr[0]);
+            csvText = arr.map(row => `${row[keys[0]]},${row[keys[1]]}`).join('\n');
+          }
+        } catch (_) {}
+      }
+      loadExternalCsv(csvText);
+      document.querySelectorAll('#stage .chart-bar').forEach(el => el.setAttribute('fill', accent));
+    }
+
+    if (cfg.export_png === true) {
+      setTimeout(() => exportStagePng(), Math.min(Math.max(duration, 400), 1600));
+    }
+  }
+};

@@ -1,0 +1,297 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "pdf_merge",
+      "description": "Merge 2 or more PDF files into a single PDF in Downloads/KitBox.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 2
+          },
+          "out_name": {
+            "type": "string",
+            "description": "Output filename ending in .pdf"
+          }
+        },
+        "required": [
+          "file_ids",
+          "out_name"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "pdf_split",
+      "description": "Extract a 1-indexed page range from a PDF into a new PDF.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file_id": {
+            "type": "string"
+          },
+          "start_page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "end_page": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "out_name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "file_id",
+          "start_page",
+          "end_page",
+          "out_name"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "pdf_compress",
+      "description": "Compress a PDF by downscaling rendered pages.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file_id": {
+            "type": "string"
+          },
+          "scale": {
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1.0,
+            "default": 0.75
+          },
+          "out_name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "file_id",
+          "out_name"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "pdf_from_images",
+      "description": "Combine 1 or more images into a single PDF.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "out_name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "file_ids",
+          "out_name"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "image_process",
+      "description": "Resize, convert format (JPEG, PNG, WEBP), compress, and/or strip EXIF metadata from an image.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file_id": {
+            "type": "string"
+          },
+          "max_width": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Target max width in px, or null to keep original"
+          },
+          "quality": {
+            "type": "integer",
+            "minimum": 10,
+            "maximum": 100,
+            "default": 85
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "JPEG",
+              "PNG",
+              "WEBP"
+            ]
+          },
+          "strip_exif": {
+            "type": "boolean",
+            "default": true
+          },
+          "out_name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "file_id",
+          "quality",
+          "format",
+          "strip_exif",
+          "out_name"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "data_format_json",
+      "description": "Validate and pretty-print or minify a JSON string.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string"
+          },
+          "minify": {
+            "type": "boolean",
+            "default": false
+          }
+        },
+        "required": [
+          "input"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "data_csv_to_json",
+      "description": "Convert raw CSV text with a header row into a JSON array.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "csv": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "csv"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "data_transform",
+      "description": "Encode/decode Base64 or URL strings, compute SHA-256/MD5 hashes, or test a regex pattern.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": [
+              "base64_encode",
+              "base64_decode",
+              "url_encode",
+              "url_decode",
+              "sha256",
+              "md5",
+              "regex_match"
+            ]
+          },
+          "input": {
+            "type": "string"
+          },
+          "pattern": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Required only when operation is regex_match"
+          }
+        },
+        "required": [
+          "operation",
+          "input"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "anime_studio_render",
+      "description": "Control the offline Anime.js WebView studio for kinetic text, SVG path drawing, or animated CSV charts, with optional PNG export via KitBoxBridge.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "kinetic_text",
+              "svg_draw",
+              "csv_chart"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "payload": {
+            "type": "string",
+            "description": "Text string for kinetic_text, SVG path data for svg_draw, or CSV/JSON rows for csv_chart"
+          },
+          "duration_ms": {
+            "type": "integer",
+            "minimum": 300,
+            "maximum": 10000,
+            "default": 1800
+          },
+          "accent_hex": {
+            "type": "string",
+            "default": "#73A2FA"
+          },
+          "export_png": {
+            "type": "boolean",
+            "default": false
+          }
+        },
+        "required": [
+          "mode",
+          "payload"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]
