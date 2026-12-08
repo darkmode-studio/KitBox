@@ -31,26 +31,46 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Build Debug APK
-        run: gradle assembleDebug --no-daemon
+      - name: Prepare Release Keystore
+        run: |
+          mkdir -p /tmp/keystore
+          keytool -genkeypair -v \
+            -keystore /tmp/keystore/kitbox-release.jks \
+            -alias kitbox \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass kitboxrelease -keypass kitboxrelease \
+            -dname "CN=KitBox, OU=DarkmodeStudio, O=DarkmodeStudio, L=Unknown, ST=Unknown, C=US"
 
-      - name: Prepare APK
+      - name: Build Optimized Release APK (R8 + Resource Shrinking)
+        env:
+          KITBOX_KEYSTORE_PATH: /tmp/keystore/kitbox-release.jks
+          KITBOX_KEYSTORE_PASS: kitboxrelease
+          KITBOX_KEY_ALIAS: kitbox
+          KITBOX_KEY_PASS: kitboxrelease
+        run: gradle assembleRelease --no-daemon
+
+      - name: Prepare Release APK
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/debug/app-debug.apk dist/KitBox-arm64-v8a-debug.apk
+          cp app/build/outputs/apk/release/app-release.apk dist/KitBox-v1.1.0-arm64-v8a-release.apk
+          ls -lh dist/
 
-      - name: Upload APK artifact
+      - name: Upload Optimized APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: KitBox-arm64-v8a-debug
-          path: dist/KitBox-arm64-v8a-debug.apk
+          name: KitBox-v1.1.0-arm64-v8a-release
+          path: dist/KitBox-v1.1.0-arm64-v8a-release.apk
 
-      - name: Publish ci-latest Release
+      - name: Publish Release v1.1.0
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ci-latest
-          name: KitBox CI Latest
-          files: dist/KitBox-arm64-v8a-debug.apk
-          prerelease: true
+          tag_name: v1.1.0
+          name: KitBox v1.1.0
+          body: |
+            ## KitBox v1.1.0 (`arm64-v8a` Release)
+            - **UI & UX Upgrade**: Edge-to-edge layout, instant tool search & category filter chips, color-coded tool cards, route-aware top bar titles, and enhanced Smart File Drop banner
+            - **APK Optimization**: Enabled R8 minification (`isMinifyEnabled = true`), resource shrinking (`isShrinkResources = true`), packaging metadata stripping, and signed `arm64-v8a` release build
+          files: dist/KitBox-v1.1.0-arm64-v8a-release.apk
+          make_latest: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
