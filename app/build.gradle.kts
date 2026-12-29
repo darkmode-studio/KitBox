@@ -12,8 +12,8 @@ android {
         applicationId = "com.darkmodestudio.kitbox"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = "1.1.0"
+        versionCode = 3
+        versionName = "1.1.1-preview"
         ndk {
             abiFilters += listOf("arm64-v8a")
         }
